@@ -6,7 +6,7 @@ You'll need a few tools installed on your computer before getting started.  More
 
 * [Git](https://git-scm.com/) for version control.
 * [Composer](https://getcomposer.org/) for managing PHP dependencies.
-* [NPM](https://www.npmjs.com/) or [Yarn](https://yarnpkg.com/en/) (your choice) for managing JS dependencies.
+* [NPM](https://www.npmjs.com/) for managing JS dependencies.
 
 ## Installing the theme
 
@@ -28,8 +28,8 @@ Virtuoso has many Node dependencies that it uses for the build process.  To inst
 npm install
 ```
 
-After this process has run, you'll want to regenerate your Composer autoload files using the following command.
+After this process has run, you'll want to install your Composer dependencies files.
 
 ```bash
-composer dump-autoload
+composer install
 ```
