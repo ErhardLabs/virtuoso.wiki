@@ -33,3 +33,7 @@ After this process has run, you'll want to install your Composer dependencies fi
 ```bash
 composer install
 ```
+
+## Advanced Custom Fields
+
+This project relies on [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/) please install this plugin after you have installed the Virtuoso theme
