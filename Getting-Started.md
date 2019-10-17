@@ -18,7 +18,7 @@ By default, everything is set up like so:
 	
 ```
 
-99% of the work that you do with your theme will be in either the `/Lib` folder or `/assets` folder.  This is pretty much where all your custom code will go.  All the other files outside of that can, of course, be tweaked.  But, for getting started, you only need to know about those two folders.
+99% of the work that you do with your theme will be in either the `/Lib` folder or `/assets` folder.  This is pretty much where all your custom code will go if you want to change the core Virtuoso theme.  If you'd like to make modifications to a specific website that doesn't alter the Virtuoso theme then please check out [the guide on theme modification for Virtuoso using the Virtuoso Grandchild plugin](https://github.com/ErhardLabs/virtuoso/wiki/Theme-modification-with-Virtuoso-Grandchild-plugin)
 
 ### root
 
