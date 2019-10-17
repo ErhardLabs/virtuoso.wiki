@@ -7,7 +7,7 @@ You'll need a few tools installed on your computer before getting started.  More
 * [Git](https://git-scm.com/) for version control.
 * [Composer](https://getcomposer.org/) for managing PHP dependencies.
 * [NPM](https://www.npmjs.com/) for managing JS dependencies.
-* [Genesis Framework](https://my.studiopress.com/themes/genesis/)
+* [Genesis Framework](https://my.studiopress.com/themes/genesis/) since Virtuoso is a child theme 
 
 # Installing the theme
 
