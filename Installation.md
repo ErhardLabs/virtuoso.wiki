@@ -1,0 +1,35 @@
+The following is a step-by-step guide for installing and setting up the Virtuoso theme.
+
+## Install programs
+
+You'll need a few tools installed on your computer before getting started.  More than likely, you already have one or more of these as a theme developer.
+
+* [Git](https://git-scm.com/) for version control.
+* [Composer](https://getcomposer.org/) for managing PHP dependencies.
+* [NPM](https://www.npmjs.com/) or [Yarn](https://yarnpkg.com/en/) (your choice) for managing JS dependencies.
+
+## Installing the theme
+
+Open the command line utility on your computer.
+
+Themes belong in your `wp-content/themes` folder.  You can directly download and install the theme if you wish.  Or, you can use the command line to do so.
+
+First, you must switch to the proper folder:
+
+```bash
+cd path/to/wp-content/themes/virtuoso
+```
+
+## Installing Node dependencies
+
+Virtuoso has many Node dependencies that it uses for the build process.  To install them, you can either use NPM or Yarn.
+
+```bash
+npm install
+```
+
+After this process has run, you'll want to regenerate your Composer autoload files using the following command.
+
+```bash
+composer dump-autoload
+```
