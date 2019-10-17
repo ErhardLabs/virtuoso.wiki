@@ -41,6 +41,23 @@ The root theme folder has several files, some of which shouldn't be edited.
 * `style.css` - Needed by WP to know this is a theme. We use this for configuration, essentially.
 * `webpack.mix.js` - Handles the Laravel Mix configuration.
 
+### /acf-json
+
+This project relies on [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/) and this folder is where all of the ACF fields are stored
+
+### /assets
+
+The `/assets` folder is where much of the magic of theme development will happen.  This is essentially the stuff that you will be editing the vast majority of the time when modifying the theme.
+
+* `fonts` - Font files.
+* `images` - PNG, JPG, and most other image files.
+* `js` - JavaScript files.
+* `sass` - SCSS/CSS files.
+
+### /config
+
+This is where you can add customizer settings
+
 ### /Lib
 
 The `/Lib` folder is where your "app" lives.  This is the PHP code for your theme.  The `/Lib` folder is using [PSR-4 Autoloading](https://www.php-fig.org/psr/psr-4/) and each class should be written in accordance to those standards. This is the same layout/coding standard that Laravel uses.
@@ -51,12 +68,3 @@ The `/dist` folder is for holding our compiled assets for distribution. These fi
 
 * `scripts` - Holds the compiled scripts.
 * `styles` - Holds the compiled stylesheets.
-
-### /assets
-
-The `/assets` folder is where much of the magic of theme development will happen.  This is essentially the stuff that you will be editing the vast majority of the time when modifying the theme.
-
-* `fonts` - Font files.
-* `images` - PNG, JPG, and most other image files.
-* `js` - JavaScript files.
-* `sass` - SCSS/CSS files.
