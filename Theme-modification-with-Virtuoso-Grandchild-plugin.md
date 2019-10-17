@@ -36,3 +36,5 @@ npm install
 Since we have Laravel mix installed into the Virtuoso Grandchild plugin, it is important to note that the styles in the virtuoso grandchild plugin will get complied into the Virtuoso Theme `/dist` folder and **WILL NOT** be compiled into the grandchild plugin. This is so the CSS from the plugin can overwrite the css in the theme and you don't have to enqueue another css file.
 
 However, if you add any javascript to the Virtuoso Grandchild plugin, those scripts will get compiled into the plugins `/dist` folder 
+
+To see how all of the build processes work please see this guide [Build processes](https://github.com/ErhardLabs/virtuoso/wiki/Build-Process)
