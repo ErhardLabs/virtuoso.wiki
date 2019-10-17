@@ -7,6 +7,7 @@ You'll need a few tools installed on your computer before getting started.  More
 * [Git](https://git-scm.com/) for version control.
 * [Composer](https://getcomposer.org/) for managing PHP dependencies.
 * [NPM](https://www.npmjs.com/) for managing JS dependencies.
+* [Genesis Framework](https://my.studiopress.com/themes/genesis/)
 
 # Installing the theme
 
@@ -45,3 +46,17 @@ This project relies on [Advanced Custom Fields Pro](https://www.advancedcustomfi
 ## Virtuoso Grandchild plugin
 
 If you'd like to make modifications to your website without modifying the theme then please use the [virtuoso grandchild theme modification plugin](https://github.com/ErhardLabs/virtuoso-grandchild)
+
+## Wrapping up
+
+This is how the `wp-content` folder structure should look when everything has been installed
+
+```
+/wp-content
+        /plugins
+          /advanced-custom-fields
+          /virtuoso-grandchild
+        /themes
+	  /genesis
+	  /virtuoso
+```
