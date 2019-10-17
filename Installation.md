@@ -8,7 +8,7 @@ You'll need a few tools installed on your computer before getting started.  More
 * [Composer](https://getcomposer.org/) for managing PHP dependencies.
 * [NPM](https://www.npmjs.com/) for managing JS dependencies.
 
-## Installing the theme
+# Installing the theme
 
 Open the command line utility on your computer.
 
@@ -34,6 +34,14 @@ After this process has run, you'll want to install your Composer dependencies fi
 composer install
 ```
 
-## Install Plugins
+# Install Plugins
+
+Virtuoso has a few plugins it relies on
+
+## Advanced Custom Fields
 
 This project relies on [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/) please install this plugin after you have installed the Virtuoso theme
+
+## Virtuoso Grandchild plugin
+
+If you'd like to make modifications to your website without modifying the theme then please use the [virtuoso grandchild theme modification plugin](https://github.com/ErhardLabs/virtuoso-grandchild)
